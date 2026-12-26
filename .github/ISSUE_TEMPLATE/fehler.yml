@@ -1,0 +1,52 @@
+name: Fehler melden
+description: Etwas funktioniert nicht wie erwartet.
+title: "[Fehler] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dieses Formular ist öffentlich. Bitte keine Kennwörter und keinen Kopplungscode angeben, auch nicht auf Bildern.
+  - type: input
+    id: version
+    attributes:
+      label: Version von Kuppelfunk
+      description: Steht im Fenster von Kuppelfunk.
+      placeholder: "5.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: pc
+    attributes:
+      label: An welchem PC tritt der Fehler auf?
+      options:
+        - Am steuernden PC
+        - Am gesteuerten PC
+        - An beiden oder nicht sicher
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows auf beiden PCs
+      placeholder: "Steuernd: Windows 11 Home 24H2, gesteuert: Windows 11 Pro 24H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: weg
+    attributes:
+      label: Verbindung
+      options:
+        - Offline, direkt über WLAN
+        - Internet, zum Beispiel über das Handy
+        - Beide PCs am selben Router
+        - Noch keine Verbindung
+    validations:
+      required: true
+  - type: textarea
+    id: ablauf
+    attributes:
+      label: Was hast du getan und was ist passiert?
+      description: Am besten Schritt für Schritt, mit dem genauen Text der Meldung und der Uhrzeit.
+    validations:
+      required: true
