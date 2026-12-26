@@ -47,7 +47,7 @@ Get-FileHash .\Kuppelfunk.exe
 
 - Die Fernsteuerung nutzt Microsoft Remotedesktop. Kuppelfunk prüft vor jeder Verbindung, ob das Zertifikat zum gekoppelten PC gehört.
 - Kopplung und Einstellungen bleiben auf deinen Geräten. Kuppelfunk sendet keine Nutzungsdaten.
-- Nur wenn du nach Updates suchst, ruft Kuppelfunk die Versionsangaben bei GitHub ab.
+- Der steuernde PC fragt nach dem Start bei GitHub nur ab, ob es eine neue Version gibt. Geladen wird ein Update erst, wenn du es auswählst.
 - Behandle den Kopplungscode wie ein Kennwort. Veröffentliche ihn nicht, auch nicht auf Bildern in Fehlermeldungen.
 
 Grenzen, die du kennen solltest: Das eigene WLAN nutzt WPA2. Startet der gesteuerte PC ohne Anmeldung, kommt hinein, wer ihn in die Hand bekommt. Eine unabhängige Sicherheitsprüfung gab es noch nicht. Eine Sicherheitslücke meldest du bitte [vertraulich](SECURITY.md).

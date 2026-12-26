@@ -1,6 +1,6 @@
 # Kuppelfunk · Nutzungsbedingungen
 
-Fassung 1 vom 26.12.2026
+Fassung 2 vom 27.12.2026
 
 Copyright © 2026 Nedim. Alle Rechte vorbehalten.
 
@@ -38,7 +38,7 @@ Der Rechteinhaber haftet unbeschränkt bei Vorsatz und grober Fahrlässigkeit, b
 
 ## 7. Daten
 
-Kuppelfunk speichert Kopplung und Einstellungen nur auf deinen Geräten. Wenn du es wünschst, speichert es dort auch deine Windows-Anmeldung am gesteuerten PC verschlüsselt. Es sendet keine Nutzungsdaten. Nur wenn du „Nach Updates suchen“ wählst, ruft das Programm die Versionsangaben bei GitHub ab. GitHub erfährt dabei wie bei jedem Seitenaufruf deine IP-Adresse und den Namen und die Version des Programms.
+Kuppelfunk speichert Kopplung und Einstellungen nur auf deinen Geräten. Wenn du es wünschst, speichert es dort auch deine Windows-Anmeldung am gesteuerten PC verschlüsselt. Es sendet keine Nutzungsdaten. Am steuernden PC ruft das Programm nach dem Start und beim Suchen nach Updates die Versionsangaben bei GitHub ab. Ein Update lädt es nur, wenn du es auswählst. GitHub erfährt dabei wie bei jedem Seitenaufruf deine IP-Adresse und den Namen und die Version des Programms.
 
 ## 8. Ende der Nutzung
 

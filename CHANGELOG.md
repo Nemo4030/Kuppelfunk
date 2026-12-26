@@ -1,5 +1,11 @@
 # Versionsverlauf
 
+## 5.2.1 · 27.12.2026
+
+- Hat das Windows-Konto am gesteuerten PC kein Kennwort, sagt Kuppelfunk das jetzt bei der Einrichtung und im Fenster. Eine Taste führt zur passenden Windows-Einstellung.
+- Auch das Anmeldefenster am steuernden PC weist darauf hin. Als Benutzer genügt dort der einfache Name, zum Beispiel „Admin“.
+- Nach dem Start prüft der steuernde PC, ob es eine neue Version gibt. Dann pocht „Updates“ mit grünem Rand. Geladen wird erst, wenn du die Taste wählst.
+
 ## 5.2 · 26.12.2026
 
 - Beim Koppeln siehst du sofort, ob der steuernde PC WLAN hat oder nur ein LAN-Kabel, und was am anderen PC zu tun ist.
