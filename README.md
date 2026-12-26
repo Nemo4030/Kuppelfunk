@@ -15,6 +15,7 @@ Der PC am Teleskop, in der Werkstatt oder auf dem Feld sendet sein eigenes WLAN.
 - **Offline oder Internet.** Ein Schalter genügt. Auf „Internet“ teilt der steuernde PC zum Beispiel den Hotspot deines Handys, dann sind beide PCs online.
 - **Auch zu Hause.** Hängen beide PCs am selben Router, verbinden sie sich darüber.
 - **Einmal anmelden.** Auf Wunsch merkt sich Kuppelfunk die Windows-Anmeldung verschlüsselt auf deinem PC.
+- **Sauber entfernen.** Kuppelfunk steht unter „Installierte Apps“ und stellt beim Entfernen die geänderten Windows-Einstellungen zurück, soweit es sie selbst geändert hat.
 - **Signierte Updates.** Kuppelfunk installiert nur Versionen mit gültiger Signatur.
 
 ## Voraussetzungen
@@ -34,7 +35,7 @@ Windows Home lässt sich nicht fernsteuern. Das ist eine Vorgabe von Windows. Zu
 3. Öffne dieselbe Datei am zweiten PC, wähle **Dieser PC steuert** und gib den Code ein.
 4. Wähle **Verbinden**.
 
-> **Hat der steuernde PC kein WLAN?** Dann treffen sich beide PCs über deinen Router. Verbinde den gesteuerten PC in Windows mit dem WLAN des Routers oder stecke dort ein LAN-Kabel ein. Der steuernde PC findet ihn danach von selbst.
+> **Hat der steuernde PC kein WLAN?** Dann treffen sich beide PCs über deinen Router. Die Einrichtung fragt danach und zeigt dir am gesteuerten PC die WLANs in der Nähe zur Auswahl. Ein LAN-Kabel geht auch.
 
 **Windows warnt beim ersten Öffnen?** Kuppelfunk hat noch kein kostenpflichtiges Herausgeberzertifikat. Windows zeigt deshalb „Unbekannter Herausgeber“. Lade die Datei nur von dieser Seite. Du kannst sie vor dem Öffnen prüfen: Der SHA-256-Wert steht in `Kuppelfunk-Version.txt` neben dem Download.
 
